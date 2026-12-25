@@ -1,0 +1,68 @@
+﻿秦岭气排球毕设参考文献（中文9篇，英文7篇）
+
+一、气排球、排球站位与比赛复盘
+[1] 张建森, 惠原婧希, 陈东升, 等. 数据驱动：麦阵技术赋能气排球教学训练的量化评估与实践验证[J]. 福建体育科技, 2025, 44(06): 35-41.
+https://fuji.cbpt.cnki.net/portal/journal/portal/client/paper/b0d21a0dee79b3566ac89a86cf7379cc
+
+[2] 肖凤娟. 自由人在现代排球比赛中的位置分析研究[J]. 体育世界(学术版), 2009(10): 17-18. DOI:10.16730/j.cnki.61-1019/g8.2009.10.057.
+https://tysj.cbpt.cnki.net/portal/journal/portal/client/paper/86b82fdb965a696a9d50ed8a23bb04d6
+
+[3] 朱懋彬. 浅析气排球的运动价值及基本技战术[J]. 运动精品, 2018, 37(11): 85-88.
+https://ydxs.cbpt.cnki.net/portal/journal/portal/client/paper/06c9631015b24050819b9555d2d1d640
+
+[4] 虞丽娟, 张辉, 戴金彪, 等. 隔网对抗项目比赛技战术分析的理论与方法[J]. 上海体育学院学报, 2007(03): 48-53. DOI:10.16099/j.cnki.jsus.2007.03.016.
+https://styb.cbpt.cnki.net/portal/journal/portal/client/paper/0ce010f15391efe319fc86169283d864
+
+二、比赛可视化与运动目标跟踪
+[5] 曹安琪, 张辉, 巫英才. 球类比赛数据可视分析技术的现状与展望[J]. 体育科研, 2021, 42(03): 26-36.
+https://tyka.cbpt.cnki.net/portal/journal/portal/client/paper/c37ba45073fa13683eefcc5800ee0f2f
+
+[6] 谷鹏, 薛振宇, 董培梅, 等. 基于局部特征关联性的足球追踪及其可视化研究[J]. 中国计量大学学报, 2024, 35(04): 655-663+691.
+https://zgjl.cbpt.cnki.net/portal/journal/portal/client/paper/edb5b05156367c4ff7732947afacdf17
+
+[7] 韩笑, 王永滨, 刘守训, 等. 基于非线性运动和空间一致的多摄像机运动员跟踪[J]. 网络新媒体技术, 2023, 12(06): 10-20. DOI:10.20064/j.cnki.2095-347X.2023.06.002.
+https://wjsy.cbpt.cnki.net/portal/journal/portal/client/paper/2512eb0d2c37bc6dc627df1088a83848
+
+三、跨场景算法参考
+[8] 陈鑫, 孙晔, 刘晓悦. 基于改进YOLOv8+ByteTrack的行人多目标跟踪方法[J]. 现代电子技术, 2026, 49(15): 52-63. DOI:10.16652/j.issn.1004-373X.2026.15.008.
+https://xddj.cbpt.cnki.net/portal/journal/portal/client/paper/023afc372eee8a232054c5ead939537e
+
+[9] 韦耿, 夏领梯, 张煜东. 模板匹配和神经网络法用于车牌识别的比较研究[J]. 微型电脑应用, 2013, 29(09): 6-8.
+https://wxdy.cbpt.cnki.net/portal/journal/portal/client/paper/770744a2cdf179f6dfb122a583da4dbb
+
+四、单机位排球与人球跟踪
+
+[10] CHEN H T, TSAI W J, LEE S Y, et al. Ball tracking and 3D trajectory approximation with applications to tactics analysis from single-camera volleyball sequences[J]. Multimedia Tools and Applications, 2012, 60(3): 641-667. DOI:10.1007/s11042-011-0833-y.
+https://scholar.nycu.edu.tw/en/publications/ball-tracking-and-3d-trajectory-approximation-with-applications-t/
+
+[11] XIA H, TRACY R, ZHAO Y, et al. Advanced Volleyball Stats for All Levels: Automatic Setting Tactic Detection and Classification with a Single Camera[EB/OL]. arXiv:2309.14753, 2023. 预印本版本。
+https://arxiv.org/abs/2309.14753
+
+[12] CUI Y, ZENG C, ZHAO X, et al. SportsMOT: A Large Multi-Object Tracking Dataset in Multiple Sports Scenes[C]//Proceedings of the IEEE/CVF International Conference on Computer Vision. 2023: 9887-9897. DOI:10.1109/ICCV51070.2023.00910.
+https://dblp.org/rec/conf/iccv/CuiZZYWW23.html
+https://arxiv.org/abs/2304.05170
+
+[13] MAKSAI A, WANG X, FUA P. What Players Do with the Ball: A Physically Constrained Interaction Modeling[C]//Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition. 2016: 972-981. DOI:10.1109/CVPR.2016.111.
+https://dblp.org/rec/conf/cvpr/MaksaiWF16.html
+
+五、目标检测、跟踪与计分板事件提取
+
+[14] ZHANG Y, SUN P, JIANG Y, et al. ByteTrack: Multi-Object Tracking by Associating Every Detection Box[C]//Computer Vision – ECCV 2022. Cham: Springer, 2022: 1-21. DOI:10.1007/978-3-031-20047-2_1.
+https://dblp.org/rec/conf/eccv/ZhangSJYWYLLW22.html
+https://arxiv.org/abs/2110.06864
+
+[15] REDMON J, DIVVALA S, GIRSHICK R, et al. You Only Look Once: Unified, Real-Time Object Detection[C]//Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition. 2016: 779-788. DOI:10.1109/CVPR.2016.91.
+https://arxiv.org/abs/1506.02640
+
+[16] GUNTUBOINA C, PORWAL A, JAIN P, et al. Deep Learning Based Automated Sports Video Summarization Using Yolo[J]. Electronic Letters on Computer Vision and Image Analysis, 2021, 20(1): 99-116. DOI:10.5565/rev/elcvia.1286.
+https://elcvia.cvc.uab.cat/article/view/v20-n1-guntuboina
+
+六、引用提示
+
+研究背景与指标设计　[1]研究气排球落点的声学定位，[2]讨论普通排球站位与进攻落点，[3][4]适合介绍项目特点和比赛观察指标。
+图表设计　[5]用于梳理球类数据可视化，[6]可参考足球轨迹展示方法。
+单机位复盘　[10]优先阅读球体候选检测、二维轨迹提取与遮挡处理。[11]参考单机位排球录像分析场景。三维重建与战术分类不属于本项目目标。
+运动员跟踪　[7]为多机位研究，[8]为行人场景，[12]为体育数据集，[13]讨论人球交互。[14]为ByteTrack原论文。[15]为初代YOLO论文，不能写成YOLOv8原论文。
+比分检测　[16]参考从记分牌提取事件时间的思路。该文采用YOLO与OCR，本项目拟对固定样式计分板采用OpenCV模板匹配。[9]仅作为模板匹配的跨场景参考。
+
+核查说明　中文文献沿用原知网期刊平台题录记录。英文文献根据期刊官网、高校学术库、DBLP、会议论文及arXiv记录整理，未逐篇核实知网外文收录。链接供核查，并不保证免费获取全文。正式引用前请阅读所引用段落，按学校格式及正文首次出现顺序重新编号。若学校不接受预印本，排除[11]。
